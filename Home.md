@@ -1,5 +1,4 @@
 Welcome to the nix wiki!
 
-- [Minimal Install How To](./MinimalInstallHowTo.md)
-- [Links / usefull to read](./README.md)
+- [Minimal Install How To](./MinimalInstallHowTo)
 - [Links / usefull to read](./README)
